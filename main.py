@@ -7,19 +7,22 @@ Standard library only, no network, no other files read or written.
 
 import os
 
-POEM = """Gran,
-your recipe card is in my kitchen drawer,
-flour on the corner where your thumb used to be.
-I meant to call you the week you died
-and tell you the bread finally rose.
-I typed it instead: It rose, Gran. It rose.
-Three words, and I couldn't press send,
-because send would mean telling a phone
-what the grave already knows.
-So I bake it every Sunday now,
-and when the kitchen fills with that smell,
-I say it out loud to the steam:
-it rose, Gran. It rose."""
+POEM = """Ana,
+don't.
+One word, typed the morning of your wedding,
+while the church bells practised overhead.
+I wrote the rest of it too — the reasons,
+the years, the way you laugh when you're nervous —
+then I read it back and it sounded
+like a man trying to steal a happiness
+he had already given away.
+I deleted everything except the one word.
+Don't. Don't. Don't.
+It stayed in my drafts like a bell
+nobody rings.
+You married him at noon.
+I sent nothing, and the bells,
+for once, were right."""
 
 OUTPUT_PATH = "/output/entry.txt"
 

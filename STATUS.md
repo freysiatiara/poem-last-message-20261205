@@ -1,31 +1,36 @@
 # STATUS — poem-last-message-20261205
 
-## Winner: C4 "Recipe Card" (Gran)
+## Winner: C6 "Don't" (Ana)
 
-Poem (456 characters, 456 bytes, UTF-8, no trailing newline):
+Poem (483 characters, 487 bytes, UTF-8, no trailing newline):
 
 ```
-Gran,
-your recipe card is in my kitchen drawer,
-flour on the corner where your thumb used to be.
-I meant to call you the week you died
-and tell you the bread finally rose.
-I typed it instead: It rose, Gran. It rose.
-Three words, and I couldn't press send,
-because send would mean telling a phone
-what the grave already knows.
-So I bake it every Sunday now,
-and when the kitchen fills with that smell,
-I say it out loud to the steam:
-it rose, Gran. It rose.
+Ana,
+don't.
+One word, typed the morning of your wedding,
+while the church bells practised overhead.
+I wrote the rest of it too — the reasons,
+the years, the way you laugh when you're nervous —
+then I read it back and it sounded
+like a man trying to steal a happiness
+he had already given away.
+I deleted everything except the one word.
+Don't. Don't. Don't.
+It stayed in my drafts like a bell
+nobody rings.
+You married him at noon.
+I sent nothing, and the bells,
+for once, were right.
 ```
+
+Switched from C4 "Recipe Card" (commit ad03b0bc) to C6 "Don't" by multi-model panel majority 3–1 (see "Panel finalis (sesi utama)" below). C4 remains #2.
 
 ## Local scores per dimension (0–1)
 
-- Feeling 0.9 — the message is undeliverable because the recipient is dead, and the poem makes the reader feel that impossibility ("telling a phone what the grave already knows") rather than explaining grief.
-- Imagery 0.9 — flour on the thumb's corner of the recipe card and speaking the message to the steam are vivid, specific images that carry the feeling.
-- Rhythm / language 0.8 — short declarative lines, the three-word message repeated as a refrain ("It rose, Gran. It rose.") with a quiet closing echo.
-- Originality 0.8 — the unsent message is three proud words to a dead grandmother, delivered as a weekly baking ritual instead of a text; no generic "I miss you".
+- Feeling 0.9 — the unsent word is a veto on a wedding, and the restraint ("I sent nothing") lands harder than any confession; the reader feels the whole life not lived.
+- Imagery 0.9 — church bells practising overhead, a draft like "a bell nobody rings", the noon wedding — concrete, timed, audible images that carry the poem's arc.
+- Rhythm / language 0.8 — the one-word message repeated three times ("Don't. Don't. Don't.") as a staccato refrain, then a long exhale to the closing line "for once, were right."
+- Originality 0.9 — the unsent message is a single forbidden word to a bride on her wedding morning, withheld out of honour ("a happiness he had already given away"), not out of fear or grief — a premise no other candidate has.
 
 ## Pairwise trail (king-of-the-hill, judge criteria order: feeling, imagery, rhythm, originality)
 
@@ -33,9 +38,13 @@ C1 vs C2 → C2 (kicker reframe beats drafts museum) · C2 vs C3 → C2 narrow (
 
 ## Top 3
 
-1. C4 "Recipe Card" — winner (above).
-2. C6 "Don't" (Ana, wedding morning) — one-word unsent message, bell imagery ("a bell nobody rings", "the bells, for once, were right"); lost narrowly on feeling to C4.
+1. C6 "Don't" — winner (above).
+2. C4 "Recipe Card" (Gran) — grief made physical ("telling a phone what the grave already knows"); lost the panel vote 1–3, narrowly on feeling in the builder's pairwise.
 3. C15 "Visiting Hours" (Daniel, hospital car park) — "a lie I couldn't even send" is the freshest twist; lost narrowly on clarity of the message's logic.
+
+## Panel finalis (sesi utama)
+
+Multi-model panel, pairwise C6 "Don't" (B) vs C4 "Recipe Card" (A): Ernie (OpenRouter) → B, hcnsec step-5 → B, hcnsec glm-5.3 → B, crowllm nemotron → A, DeepSeek-V4.1-Flash → 503 gagal 2x (no vote). Mayoritas 3–1 untuk C6 "Don't". glm-5.3 (keluarga model yang sama dengan juri kompetisi) juga memilih B.
 
 ## Expectation
 
